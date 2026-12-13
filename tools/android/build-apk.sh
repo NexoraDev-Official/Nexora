@@ -104,6 +104,7 @@ OUT="$ROOT/target/android"
 STAGE="$OUT/stage-$OUT_SUFFIX"
 rm -rf "$STAGE"
 mkdir -p "$STAGE/res" "$STAGE/assets/resources" "$STAGE/classes" "$STAGE/dex" "$STAGE/apk/lib"
+cp -R "$ROOT/tools/android/res/." "$STAGE/res/"
 
 # 1. Build Rust shared libraries for each requested ABI.
 for ABI in "${ABIS[@]}"; do
