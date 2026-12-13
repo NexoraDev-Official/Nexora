@@ -603,14 +603,14 @@ pub fn apply(ctx: &egui::Context) {
 
 pub fn dock_style(style: &egui::Style) -> egui_dock::Style {
     let mut s = egui_dock::Style::from_egui(style);
-    let tab_rounding = CornerRadius { nw: 4, ne: 4, sw: 0, se: 0 };
+    let tab_rounding = CornerRadius { nw: 5, ne: 5, sw: 0, se: 0 };
     s.tab_bar.bg_fill = panel_dark();
     s.tab_bar.hline_color = divider();
     s.tab_bar.height = f32::from_bits(SLOT_TAB_BAR_HEIGHT.load(Ordering::Relaxed));
     // Compact left-aligned tabs by default; single docked tool panels override
     // this per leaf to keep Studio's full-width centred title bar.
     s.tab_bar.fill_tab_bar = false;
-    s.tab.spacing = 2.0;
+    s.tab.spacing = 3.0;
     s.tab.active.bg_fill = active_tab();
     s.tab.active.text_color = text();
     s.tab.active.outline_color = divider();
