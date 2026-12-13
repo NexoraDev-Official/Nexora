@@ -18,24 +18,24 @@ use egui::{Color32, CornerRadius, Stroke};
 pub mod defaults {
     use egui::Color32;
 
-    pub const BG: Color32 = Color32::from_rgb(25, 26, 31);
-    pub const PANEL: Color32 = Color32::from_rgb(25, 26, 31);
-    pub const PANEL_ALT: Color32 = Color32::from_rgb(44, 45, 51);
-    pub const PANEL_DARK: Color32 = Color32::from_rgb(32, 34, 39);
+    pub const BG: Color32 = Color32::from_rgb(24, 23, 31);
+    pub const PANEL: Color32 = Color32::from_rgb(29, 27, 38);
+    pub const PANEL_ALT: Color32 = Color32::from_rgb(42, 39, 54);
+    pub const PANEL_DARK: Color32 = Color32::from_rgb(33, 31, 43);
     /// The menu bar.
-    pub const MENU_BAR: Color32 = Color32::from_rgb(18, 18, 21);
+    pub const MENU_BAR: Color32 = Color32::from_rgb(21, 19, 28);
     /// The selected ribbon tab / toggled tool.
-    pub const ACTIVE_TAB: Color32 = Color32::from_rgb(51, 52, 58);
-    pub const DIVIDER: Color32 = Color32::from_rgb(53, 55, 65);
+    pub const ACTIVE_TAB: Color32 = Color32::from_rgb(54, 47, 72);
+    pub const DIVIDER: Color32 = Color32::from_rgb(59, 53, 74);
     pub const TEXT: Color32 = Color32::from_rgb(247, 247, 248);
     pub const TEXT_DIM: Color32 = Color32::from_rgb(165, 167, 174);
-    pub const ACCENT: Color32 = Color32::from_rgb(51, 95, 255);
-    pub const SELECT: Color32 = Color32::from_rgb(25, 153, 255);
-    pub const SELECT_BG: Color32 = Color32::from_rgb(38, 62, 120);
-    pub const HOVER_BG: Color32 = Color32::from_rgb(44, 45, 51);
+    pub const ACCENT: Color32 = Color32::from_rgb(128, 99, 242);
+    pub const SELECT: Color32 = Color32::from_rgb(167, 139, 250);
+    pub const SELECT_BG: Color32 = Color32::from_rgb(68, 53, 110);
+    pub const HOVER_BG: Color32 = Color32::from_rgb(48, 43, 61);
     /// 3D hover outline (Studio's "Hover Over Color").
     pub const HOVER_3D: Color32 = Color32::from_rgb(179, 230, 255);
-    pub const FAINT_BG: Color32 = Color32::from_rgb(30, 31, 37);
+    pub const FAINT_BG: Color32 = Color32::from_rgb(31, 29, 41);
     /// The Device Simulator (sampled from Studio 0.748's captures): its bar,
     /// the bar's pills (light while their menu is open), the device frame's
     /// black and dark grey bodies, its side buttons and side frame, and the
@@ -63,11 +63,11 @@ pub mod defaults {
     /// warn, error, success); [`text_on`] picks it over white when it reads better.
     pub const ON_ACCENT: Color32 = Color32::from_rgb(255, 255, 255);
 
-    pub const CORNER_RADIUS_WINDOW: u8 = 3;
-    pub const CORNER_RADIUS_WIDGET: u8 = 2;
-    pub const ITEM_SPACING: [f32; 2] = [6.0, 4.0];
-    pub const BUTTON_PADDING: [f32; 2] = [6.0, 2.0];
-    pub const TAB_BAR_HEIGHT: f32 = 24.0;
+    pub const CORNER_RADIUS_WINDOW: u8 = 5;
+    pub const CORNER_RADIUS_WIDGET: u8 = 4;
+    pub const ITEM_SPACING: [f32; 2] = [7.0, 5.0];
+    pub const BUTTON_PADDING: [f32; 2] = [7.0, 3.0];
+    pub const TAB_BAR_HEIGHT: f32 = 25.0;
     pub const DOCK_SEPARATOR_WIDTH: f32 = 2.0;
 }
 
