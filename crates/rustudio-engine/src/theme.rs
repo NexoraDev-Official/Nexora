@@ -2,12 +2,9 @@
 //! panel and overlay reads the active palette in a single relaxed load without
 //! lock contention on Desktop or Web (`wasm32`).
 //!
-//! Default palette (`defaults::*`): Roblox Studio's dark theme, sampled from a
-//! Studio Baseplate screenshot (Vinegar) — panel #191a1f, headers #202227, menu
-//! bar #121215, fields #2c2d33, active tab #33343a, dividers #353741, accent
-//! #335fff (the Play button) — and Studio's "Select Color" (0.1, 0.6, 1) /
-//! "Hover Over Color" (0.7, 0.9, 1) settings. rustudio's name and icons stay
-//! its own.
+//! Default palette (`defaults::*`): a Studio-inspired dark interface with
+//! Nexora's restrained violet accents. The familiar panel hierarchy, toolbar
+//! placement, selection behavior, and 3D interaction remain unchanged.
 
 use std::sync::atomic::{AtomicU32, AtomicU64, AtomicU8, Ordering};
 
@@ -20,22 +17,22 @@ pub mod defaults {
 
     pub const BG: Color32 = Color32::from_rgb(25, 26, 31);
     pub const PANEL: Color32 = Color32::from_rgb(25, 26, 31);
-    pub const PANEL_ALT: Color32 = Color32::from_rgb(44, 45, 51);
-    pub const PANEL_DARK: Color32 = Color32::from_rgb(32, 34, 39);
+    pub const PANEL_ALT: Color32 = Color32::from_rgb(45, 42, 52);
+    pub const PANEL_DARK: Color32 = Color32::from_rgb(32, 29, 38);
     /// The menu bar.
-    pub const MENU_BAR: Color32 = Color32::from_rgb(18, 18, 21);
+    pub const MENU_BAR: Color32 = Color32::from_rgb(19, 17, 24);
     /// The selected ribbon tab / toggled tool.
-    pub const ACTIVE_TAB: Color32 = Color32::from_rgb(51, 52, 58);
-    pub const DIVIDER: Color32 = Color32::from_rgb(53, 55, 65);
+    pub const ACTIVE_TAB: Color32 = Color32::from_rgb(54, 47, 66);
+    pub const DIVIDER: Color32 = Color32::from_rgb(58, 52, 69);
     pub const TEXT: Color32 = Color32::from_rgb(247, 247, 248);
     pub const TEXT_DIM: Color32 = Color32::from_rgb(165, 167, 174);
-    pub const ACCENT: Color32 = Color32::from_rgb(51, 95, 255);
-    pub const SELECT: Color32 = Color32::from_rgb(25, 153, 255);
-    pub const SELECT_BG: Color32 = Color32::from_rgb(38, 62, 120);
-    pub const HOVER_BG: Color32 = Color32::from_rgb(44, 45, 51);
+    pub const ACCENT: Color32 = Color32::from_rgb(139, 92, 246);
+    pub const SELECT: Color32 = Color32::from_rgb(167, 139, 250);
+    pub const SELECT_BG: Color32 = Color32::from_rgb(61, 45, 91);
+    pub const HOVER_BG: Color32 = Color32::from_rgb(51, 46, 60);
     /// 3D hover outline (Studio's "Hover Over Color").
     pub const HOVER_3D: Color32 = Color32::from_rgb(179, 230, 255);
-    pub const FAINT_BG: Color32 = Color32::from_rgb(30, 31, 37);
+    pub const FAINT_BG: Color32 = Color32::from_rgb(30, 27, 36);
     /// The Device Simulator (sampled from Studio 0.748's captures): its bar,
     /// the bar's pills (light while their menu is open), the device frame's
     /// black and dark grey bodies, its side buttons and side frame, and the
@@ -63,8 +60,8 @@ pub mod defaults {
     /// warn, error, success); [`text_on`] picks it over white when it reads better.
     pub const ON_ACCENT: Color32 = Color32::from_rgb(255, 255, 255);
 
-    pub const CORNER_RADIUS_WINDOW: u8 = 3;
-    pub const CORNER_RADIUS_WIDGET: u8 = 2;
+    pub const CORNER_RADIUS_WINDOW: u8 = 4;
+    pub const CORNER_RADIUS_WIDGET: u8 = 3;
     pub const ITEM_SPACING: [f32; 2] = [6.0, 4.0];
     pub const BUTTON_PADDING: [f32; 2] = [6.0, 2.0];
     pub const TAB_BAR_HEIGHT: f32 = 24.0;
